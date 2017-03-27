@@ -3,6 +3,8 @@ Basic documentation starts in the [README](https://github.com/webhue/appannie) f
 
 This page focuses on the basics, but more complex calls are detailed on separate pages. See the list at the bottom.
 
+Also make sure you read the [Terminology](https://support.appannie.com/hc/en-us/articles/204208804-4-Terminology-) page
+
 # Metadata
 
 Countries and currencies are one of the most basic units used by the API. Getting a list of available countries and currencies:
